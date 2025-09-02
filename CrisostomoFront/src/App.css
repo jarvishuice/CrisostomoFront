@@ -12,6 +12,14 @@
             --failure-color: #d9534f;
             --unstable-color: #f0ad4e;
             --disabled-color: #999;
+            --jenkins-header-bg: #2c3e50; /* Azul oscuro/gris para el header */
+    --jenkins-sidebar-bg: #f0f3f5; /* Gris claro para el sidebar */
+    --jenkins-main-bg: #ffffff; /* Fondo principal blanco */
+    --jenkins-primary-blue: #007bff; /* Azul primario para botones y enlaces */
+    --jenkins-text-color: #333333;
+    --jenkins-border-color: #dddddd;
+    --card-bg: #f8f9fa;
+    --card-shadow: 0 2px 4px rgba(0,0,0,0.1);
         }
 
         /* Estilos Generales */
@@ -22,7 +30,7 @@
         }
 
         body {
-            font-family: 'Roboto', sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             background-color: var(--secondary-color);
             color: var(--text-color);
         }
@@ -451,3 +459,89 @@
                 font-size: 0.9rem;
             }
         }
+
+        /* --- Galería de Libros --- */
+.book-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* --- Tarjeta de Libro --- */
+.book-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--jenkins-border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.book-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--jenkins-border-color);
+}
+
+.book-card-content {
+    padding: 15px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-card-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.book-card-content .author {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.book-card-content .description {
+    font-size: 0.9rem;
+    flex: 1;
+    margin-bottom: 15px;
+}
+
+.book-card-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    border: 1px solid var(--jenkins-border-color);
+    border-radius: 5px;
+    background-color: #fff;
+    color: var(--jenkins-text-color);
+    cursor: pointer;
+    text-align: center;
+    font-weight: 500;
+    flex: 1;
+}
+
+.btn-primary {
+    background-color: var(--jenkins-primary-blue);
+    color: white;
+    border-color: var(--jenkins-primary-blue);
+}
+
+.btn:hover {
+    opacity: 0.9;
+    text-decoration: none;
+}

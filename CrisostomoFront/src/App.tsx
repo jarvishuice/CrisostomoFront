@@ -3,6 +3,7 @@ import "./App.css";
 import MainLayout from "./templates/MainLayout";
 import { authLoader } from "./utils/authLoader";
 import LoginPage from "./pages/LoginPage";
+import GalleryTest from "./templates/GalleryTest";
 
 
 
@@ -17,8 +18,8 @@ const router = createBrowserRouter([
         element: <h1>index </h1>,
       },
       {
-        path: "chat",
-        element: <h1>chat</h1>,
+        path: "Test",
+        element: <GalleryTest></GalleryTest>,
       },
     
     ],
